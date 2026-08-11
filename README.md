@@ -19,7 +19,7 @@ The system uses a NodeMCU ESP8266 as the main controller and integrates a potent
 
 ## Hardware and IoT Dashboard
 
-![Patient Position Reminder System](images/project-overview.jpg)
+![Patient Position Reminder System](image.png)
 
 The image above shows the physical hardware prototype together with the Blynk IoT platform used for remote monitoring.
 
